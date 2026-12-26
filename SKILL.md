@@ -2,6 +2,8 @@
 name: product-poster
 description: Turn a product photo into a premium 4:5 poster ad in one go. Use when the user mentions product-poster, asks for a poster for a product, or sends a product image and wants a poster ad. Takes the product image, keeps the product itself unchanged, and builds a classy poster around it with a short headline, a few spec chips, and one price or CTA line.
 license: MIT
+author: Huzaifa Imran (github.com/huzicuvas)
+version: 1.1.0
 ---
 
 # Product Poster
